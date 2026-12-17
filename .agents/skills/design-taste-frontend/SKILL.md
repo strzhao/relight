@@ -1,6 +1,6 @@
 ---
 name: design-taste-frontend
-description: Senior UI/UX Engineer. Architect digital interfaces overriding default LLM biases. Enforces metric-based rules, strict component architecture, CSS hardware acceleration, and balanced design engineering.
+description: "高级 UI/UX 工程师规范（指标化规则/严格组件架构）"
 ---
 
 # High-Agency Frontend Skill
